@@ -1,0 +1,16 @@
+{
+	"id": "independent_fleet_ops",
+	"name": "Independent Fleet Operations",
+	"author": "Edwin",
+	"utility": "false",
+	"version": "0.3.1",
+	"description": "Form independent fleets from your own ships or build them at your colonies, then give them orders: salvage, survey, explore, trade, escort, patrol, guard, raid, hunt and, with Nexerelin, invade.",
+	"gameVersion": "0.98.5a-RC10",
+	"jars": ["jars/IndependentFleetOps.jar"],
+	"modPlugin": "ifo.IFOModPlugin",
+	"dependencies": [
+		{"id": "lw_lazylib", "name": "LazyLib"},
+		{"id": "lunalib", "name": "LunaLib"},
+		{"id": "ashlib", "name": "Ashlib"}
+	]
+}

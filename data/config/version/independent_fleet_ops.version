@@ -1,0 +1,12 @@
+{
+	# For the version checker in LunaLib. The version is the one in mod_info.json.
+	"masterVersionFile":"https://raw.githubusercontent.com/EF201/independent-fleet-ops/main/data/config/version/independent_fleet_ops.version",
+	"modName":"Independent Fleet Operations",
+	"directDownloadURL":"https://github.com/EF201/independent-fleet-ops/releases/latest/download/IndependentFleetOperations.zip",
+	"modVersion":
+	{
+		"major":0,
+		"minor":3,
+		"patch":1
+	}
+}

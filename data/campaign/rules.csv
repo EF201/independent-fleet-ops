@@ -1,0 +1,11 @@
+id,trigger,conditions,script,text,options,notes
+ifo_marketOptions,PopulateOptions,"$hasMarket
+$menuState == main
+ifo_MarketOptions visible",ifo_MarketOptions add,,,
+ifo_marketFleetsSel,DialogOptionSelected,$option == ifo_optFleets,ifo_OpenFleetCommand,,,
+ifo_assignSalvageOption,PopulateSalvageOptions1,ifo_AssignFleet visible,,,5:ifo_optAssignSalvage:Assign an independent fleet...,
+ifo_assignSurveyOption,PopulateOptions,"$market.isPlanetConditionMarketOnly
+!$market.isSurveyed
+ifo_AssignFleet visible",,,5:ifo_optAssignSurvey:Assign an independent fleet...,
+ifo_assignSalvageSel,DialogOptionSelected,$option == ifo_optAssignSalvage,ifo_AssignFleet salvage,,,
+ifo_assignSurveySel,DialogOptionSelected,$option == ifo_optAssignSurvey,ifo_AssignFleet survey,,,

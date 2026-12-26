@@ -1,0 +1,76 @@
+fieldID,fieldName,fieldType,defaultValue,secondaryValue,fieldDescription,minValue,maxValue,tab
+ifo_headerLimits,,Header,Fleet limits,,,,,General
+ifo_baseFleetCap,Base fleet cap,Int,2,,"Independent fleets allowed before bonuses. At 0, only bonuses and captains with Independent Command allow fleets.",0,20,General
+ifo_fleetCapSkillIds,Skills that raise the fleet cap,String,officer_management,,"Comma-separated player skill ids. +1 to the fleet cap for having any of them, once in total. The word none turns the bonus off.",,,General
+ifo_fleetCapColonyMinSize,Colony size for a fleet bonus,Int,6,,"+1 to the fleet cap for each of your colonies of at least this size with a military base or high command. At 0, any size counts.",0,10,General
+ifo_maxShipsPerFleet,Max ships per fleet,Int,30,,The most ships in one independent fleet. Fleet Admiral adds 10. Lowering it takes no ship away from a fleet.,1,100,General
+ifo_headerInterface,,Header,Interface,,,,,General
+ifo_ashlibTab,Tab on the Command screen,Boolean,true,,Adds an Independent Fleets tab to the Command screen. Takes effect when a save is loaded.,,,General
+ifo_headerCaptainPay,,Header,Captain pay,,,,,Captains
+ifo_captainBaseSalary,Captain base salary,Int,1000,,"Credits per month for each captain, before the extra per level. Also part of the hiring fee, which is one month's salary. At 0, no base salary.",0,20000,Captains
+ifo_captainSalaryPerLevel,Captain salary per level,Int,400,,"Extra credits per month for each captain level, also in the hiring fee. At 0, all levels cost the same.",0,5000,Captains
+ifo_idleSalaryMult,Idle salary multiplier,Double,0.5,,"Share of salary paid to an idle captain or one held for a fleet being built, and to an officer in the reserve. 0.5 is half, 0 nothing, 2 double.",0,2,Captains
+ifo_headerCaptainHiring,,Header,Hiring and levels,,,,,Captains
+ifo_captainLevelCap,Captain level cap,Int,15,,"Captains earn no experience at or above this level; one already higher, or hired higher, keeps it. The closer a captain is to the cap, the more and better officers they hire. At 1, captains never level up and all hire as the weakest captain does.",1,50,Captains
+ifo_captainBattleMult,Captain skills in battles without you,Double,1,,Multiplies the strength that captain skills add to their fleet in battles without you. 0 turns it off.,0,4,Captains
+ifo_hireMinMarketSize,Smallest market for hiring,Int,3,,Smallest market size for hiring captains and officers. 0 allows any market that isn't hostile.,0,10,Captains
+ifo_candidateCount,Candidates per market,Int,3,,"Captains offered for hire at a market, and the same number of officers.",1,10,Captains
+ifo_candidateRefreshDays,Candidate refresh time (days),Int,30,,Days until a market offers new captains and officers. Changing it changes who is offered right away.,1,365,Captains
+ifo_headerSafety,,Header,Retreat and engagement,,,,,Behaviour
+ifo_retreatMinCR,Retreat below combat readiness,Double,0.3,,"A fleet on an order drops its orders and goes home when average combat readiness falls below this; 0.3 is 30%%. 0 never retreats for readiness. Not on Return, Disband, Rendezvous or Refit. A fleet sent out again while still below it is not recalled.",0,1,Behaviour
+ifo_retreatMinStrengthFraction,Retreat below strength,Double,0.5,,"A fleet on an order drops its orders and goes home when its strength falls below this share of its starting strength. 0 never retreats for losses; 1 retreats after any loss. Not on Return, Disband, Rendezvous or Refit. A fleet sent out again while still below it is not recalled.",0,1,Behaviour
+ifo_decisionStrengthRatio,Ask before engaging above,Double,0.75,,A fleet asks before fighting an enemy whose estimated strength is above this share of its own. Warlord doubles it. 0 asks about any armed enemy.,0,5,Behaviour
+ifo_headerSupply,,Header,Supplies and fuel,,,,,Behaviour
+ifo_resupplyDays,Resupply when below (days),Double,15,,"A fleet resupplies when its supplies or fuel cover fewer days than this, or are under half of what it can hold if that is less. 0 never makes a resupply trip.",0,120,Behaviour
+ifo_resupplyTargetDays,Resupply up to (days),Double,60,,"Days of supplies and fuel taken on at a resupply. Also the fuel kept at a cargo handover, and the room an auto-trader leaves for supplies. Never less than the trigger above; 0 (with the trigger at 0 too) means none.",0,365,Behaviour
+ifo_resupplyHomeMaxLY,Max distance to draw from home (LY),Double,10,,"Home storage is preferred over nearer markets if home is within this many light-years. Farther off, home is like any other market. 0 means only when home is in the fleet's star system.",0,100,Behaviour
+ifo_startingSupplyDays,Starting supplies (days),Double,60,,"Days of supplies suggested for a new fleet (also offered: none, half, double; fuel is chosen separately). Also the supplies and fuel a delivered built-to-order fleet buys, and the supplies a fleet keeps after a cargo handover or repair. At 0, none.",0,365,Behaviour
+ifo_headerPerformance,,Header,Logs and update rate,,,,,Performance
+ifo_eventLogSize,Fleet log length,Int,10,,"Recent events each fleet keeps, 1 to 10; its intel entry shows the newest 10 at most. Applies to new fleets at once, to others after a save is loaded.",1,10,Performance
+ifo_tickDaysExecuting,Update interval on orders (days),Double,0.25,,Days between updates of a fleet carrying out an order. Lower reacts faster but costs more performance.,0.05,2,Performance
+ifo_tickDaysIdle,Update interval when idle (days),Double,1,,Days between updates of a fleet that is travelling or idle. Lower reacts faster but costs more performance.,0.1,10,Performance
+ifo_headerOfficers,,Header,Officers,,,,,Captains
+ifo_officersCountAgainstLimit,Fleet officers use the officer limit,Boolean,true,,"Your officers in independent fleets count against your officer limit; officers hired by captains never do. Checked only when an officer is assigned or hired, also when you form or order a fleet with officers.",,,Captains
+ifo_officerXpMult,Experience of fleet officers,Double,1,,Multiplies the experience your officers in independent fleets earn from their fleet's battles. 0 turns it off.,0,10,Captains
+ifo_autoOfficerCountMult,Officers hired by captains,Double,1,,"Multiplies how many officers a captain hires. 0 hires none. Never more than the game allows such a captain's fleet, or than its combat ships without an officer. Officers already in a fleet stay.",0,5,Captains
+ifo_autoOfficerLevelBonus,Level of officers hired by captains,Int,0,,Added to the highest level of officers hired by captains. The game's officer level limit still applies. Officers already hired don't change.,-5,5,Captains
+ifo_autoOfficersDefault,Captains hire officers,Boolean,true,,Captains hire officers in fleets whose own switch you haven't changed.,,,Captains
+ifo_headerCaptainXp,,Header,Captain experience,,,,,Captains
+ifo_xpOrderMult,Experience from orders,Double,1,,"Multiplies captain experience from completed orders, escort days and captured markets. 0 turns it off.",0,10,Captains
+ifo_xpBattleMult,Experience from battles,Double,1,,Multiplies captain experience from battles won. 0 turns it off.,0,10,Captains
+ifo_xpSalvageMult,Experience from salvage,Double,1,,Multiplies captain experience from salvage value. 0 turns it off.,0,10,Captains
+ifo_xpFindMult,Experience from finds,Double,1,,Multiplies captain experience from survey and exploration finds. 0 turns it off.,0,10,Captains
+ifo_xpTradeMult,Experience from trade,Double,1,,Multiplies captain experience from trade profit. 0 turns it off.,0,10,Captains
+ifo_headerSalvage,,Header,Salvage,,,,,Behaviour
+ifo_salvageBlacklistMemKeys,Never salvage,String,"$ziggurat,$hamatsu,$onslaughtMkI,$gateScanDerelict,$limboMiningStation,$madeStationAShrine",,Comma-separated memory keys. A fleet never salvages an object carrying one of them. Story and mission objects are left alone even without this list. The word none empties the list.,,,Behaviour
+ifo_headerExplore,,Header,Exploration,,,,,Behaviour
+ifo_exploreRadiusLY,Exploration radius (LY),Double,10,,How many light-years Explore searches around the starting system. Pathfinder increases it. Not used for a constellation.,1,100,Behaviour
+ifo_exploreMaxSystems,Max systems per exploration,Int,20,,"The most star systems an explore order plans ahead. It looks again after visiting them, so one order can visit more.",1,100,Behaviour
+ifo_exploreDangerRatio,Skip dangerous systems below,Double,1,,A dangerous system is skipped if the fleet's strength is below this many times the threat there. 0 never skips.,0,10,Behaviour
+ifo_exploreDangerStrength,Least threat in dangerous systems,Double,150,,"The least threat assumed in a system tagged as dangerous, in fleet strength. 0 counts only the hostile fleets there.",0,10000,Behaviour
+ifo_exploreChainSurvey,Survey while exploring,Boolean,false,,Explore orders also survey planets. The preset of the 'Also survey' switch in the order form. Fleets built to order take it when you add the order. Orders already given don't change.,,,Behaviour
+ifo_exploreChainSalvage,Salvage while exploring,Boolean,false,,Explore orders also salvage. The preset of the 'Also salvage' switch in the order form. Fleets built to order take it when you add the order. Orders already given don't change.,,,Behaviour
+ifo_headerTrade,,Header,Trade,,,,,Behaviour
+ifo_tradeRadiusLY,Trade radius (LY),Double,15,,How many light-years around the starting system the auto-trader looks for markets. Not used for constellations or routes.,1,100,Behaviour
+ifo_tradeMaxMarkets,Max markets per trade search,Int,40,,"The most markets the auto-trader compares, nearest first. Not used for routes.",2,40,Behaviour
+ifo_tradeMaxCommodities,Max commodities per trade search,Int,20,,The most commodities the auto-trader compares. Not used for routes.,1,20,Behaviour
+ifo_tradeMinMargin,Least trade margin,Double,0.15,,"Least profit after supplies and fuel, as a share of the cost of the goods, for an auto-trade. 0.15 is 15%%; 0 takes any profit. Routes use their own lowest price.",0,10,Behaviour
+ifo_tradeDefaultBudget,Default trade budget,Int,50000,,Preset auto-trade budget: the most credits spent on goods per trip. At 0 it buys nothing. Not used for routes. Orders already given don't change.,0,10000000,Behaviour
+ifo_tradeAllowSmuggling,Allow smuggling,Boolean,false,,Trading fleets may deal in goods that are illegal at a market.,,,Behaviour
+ifo_headerCombat,,Header,Combat orders,,,,,Behaviour
+ifo_engageRange,Engage range,Double,1500,,"Patrol, guard, sweep, raid and invasion orders go after hostile fleets this close, in map units. During an invasion they must also be this close to the target.",100,20000,Behaviour
+ifo_guardRadius,Guard radius,Double,1000,,"How far from its post a guarding fleet goes to meet a hostile fleet, in map units. Fixed when the order is given.",100,20000,Behaviour
+ifo_patrolRadius,Patrol radius,Double,4000,,"Radius of a patrol around a market or object, in map units. Not used for system patrols. Fixed when the order is given.",500,50000,Behaviour
+ifo_patrolWaypointDays,Days at each patrol point,Double,2,,Days a patrolling fleet waits at each point. 0 moves on at once.,0,30,Behaviour
+ifo_huntSweepDays,Hunt sweep days,Int,30,,Days a hunt sweep lasts. Fixed when the order is given.,1,365,Behaviour
+ifo_huntXpPerStrength,Hunt experience per strength,Double,2,,"Bonus captain experience per point of strength destroyed in a hunt (a sweep pays at its end), or of a market's ground defenders after a successful raid. 0 turns both off. The experience multipliers don't change it.",0,100,Captains
+ifo_raidMinAdvantage,Raid minimum advantage,Double,1,,"Marine strength needed to raid, as a multiple of the ground defenses. Disrupting an industry also needs the game's own minimum. 0 skips this check.",0,10,Behaviour
+ifo_invadeMinAdvantage,Invade minimum advantage,Double,1.25,,"Landing force strength (marines and heavy armaments) needed to invade, as a multiple of the garrison. 0 skips this check. The station check stays.",0,10,Behaviour
+ifo_raidMarineReserve,Raid marine reserve,Double,0,,"Share of the fleet's marines kept back in raids. 0 sends all; 1 sends none, so no raid can happen.",0,1,Behaviour
+ifo_headerBuild,,Header,Build to order,,,,,Behaviour
+ifo_buildMaxFP,Largest fleet to order (FP),Int,200,,"The most fleet points in one built-to-order fleet, or in one order of replacement ships.",10,200,Behaviour
+ifo_buildCostMult,Build price multiplier,Double,1.25,,"Multiplies the price of ships built to order, replacements included. 1 is the plain value of hulls and fittings. Orders already placed don't change.",0.1,10,Behaviour
+ifo_buildRefundFraction,Refund on cancelling,Double,0.75,,"Share of price and fleet request points returned when you cancel an order, at the value set then. 0.75 is 75%%; 0 returns nothing. An order the game cancels is refunded in full.",0,1,Behaviour
+ifo_buildBaseDays,Base build time (days),Double,30,,"Days every build takes before fleet size, replacements included. The market's ship production changes the total. Orders already placed don't change.",0,365,Behaviour
+ifo_buildFPPerDay,Fleet points built per day,Double,5,,"Fleet points built per day after the base time, at normal ship production. Orders already placed don't change.",1,200,Behaviour
+ifo_buildNexDiscount,Fleet request discount,Double,0.5,,Share of the price saved when Nexerelin fleet request points cover the whole order; part cover saves that part. 0.5 is half price; 0 saves nothing. Replacement ships use no points.,0,0.9,Behaviour

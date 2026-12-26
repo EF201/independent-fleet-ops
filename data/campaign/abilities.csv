@@ -1,0 +1,2 @@
+name,id,type,tags,activationDays,activationCooldown,durationDays,deactivationDays,deactivationCooldown,unlockedAtStart,defaultForAIFleet,musicSuppression,uiOn,uiOff,uiLoop,worldOn,worldOff,worldLoop,icon,plugin,ai,desc,sortOrder
+Fleet Command,ifo_fleet_command,DURATION,,0,,0,0,0,TRUE,,,,,,,,,graphics/icons/skills/fleet_logistics.png,ifo.campaign.ui.FleetCommandAbility,,Command your independent fleets.,1100
